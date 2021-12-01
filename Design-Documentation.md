@@ -1,4 +1,3 @@
-This is the Design Documentation
 From the early analysis of the customer requirements we decided to
 focus on the on premise variant. Jira on-premise is a Java application, which is bundled in a
 modified Version of Apache Tomcat and can feature an external database, which will be
@@ -11,7 +10,7 @@ HTML/Javascript/CSS and JSP code on the presentation layer.
 
 ![Runtime Components](https://github.com/woxihyc/Images/blob/doc/design-pic1.png?raw=true)
 
-Code Components
+## Code Components
 
 In our case we are not differentiating between the components within a client and a server
 as the server is available through Jira. We rather focus on the modules needed to implement
@@ -27,10 +26,10 @@ In the scope of the Jirassic park project we would develop following modules:
 
 ● Issues, covering the accept and decline functionality within a request
 
-● Project management, which considers users with a project manager role and needed functionalities as: request management, project calendar and overview of open and closed requests.
+● Project management, which considers users with a project manager role and needed functionalities as: request management, project calendar and overview of open and closed requests
 
 ● Team management offers almost the same features as the project management
-module but from the perspective of a team manager role.
+module but from the perspective of a team manager role
 
 ● Furthermore a module project setting will be implemented which control settings of a
 project and validates requirements
@@ -39,14 +38,14 @@ project and validates requirements
 
 ![Code Components](https://github.com/woxihyc/Images/blob/doc/design-pic2.png?raw=true)
 
-Technology Summary
+## Technology Summary
 
 We use different technologies to facilitate the “agile transformation”-plugin in Jira. Depending
 on the deployment (on cloud vs. on premises) we have two different technology stacks to be
 used in development. The deployment will be decided by Bearing Point, our business
 partners. It is planned to deploy on premises but a final decision is still pending.
 
-On cloud
+**On cloud**
 
 Github + Git: We will use Git for software version control in our development. Our repository
 will be hosted on Github.
@@ -66,7 +65,7 @@ project dependencies and documentation.
 jsr311-api: Interfaces and annotations for creating RESTful applications in Java.
 JUnit: JUnit is a framework for unit tests in Java.
 
-On premises
+**On premises**
 
 Includes the same technology stack as the cloud and the following:
 
