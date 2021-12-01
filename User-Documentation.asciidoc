@@ -1,0 +1,41 @@
+This is the User Documentation
+
+This plugin implements a capacity planner which is part of an Agile Planning Platform.
+
+The capacity planner optimizes the coordination between agile teams to make sprints time - efficient.
+
+
+
+Agile Planning
+
+through the Agile Planning Menu the user can access the Capacity Planner and access the Project Settings
+My Planer: leads the user to tha landing page of the Capacity Planner
+Project Settings: leads the user to project settings where they can enable the plugin for their project 
+Team Management: overall management of teams and creation of new ones
+Side Navigation
+
+
+the side navigation gives an overview of the commands specific for the Capacity Planer
+Manage Teams: tbd
+Add Team Members: by clicking on it a Team Manager can add new members to teams they are responsible for
+Create Request: by clicking on it the create panel pops up and the user is able to create new request
+Request Overview: leads the user to a preset query, which filter all requests which are open or done
+Planner Main Page
+the planner main page gives an overview of both personal and team calendar, so that a Team Manager can easily control the available capacities of their team. Once they have an overview of the available capacities, they can switch to the Request Overview Tab in order to get an overview of the existing requests
+Personal Calendar: a calendar view of personal issues
+Team Calendar: a calendar view of the requests in progress
+
+Mock-up of Calendar
+Request Overview: users can use either a basic or JQL search in order to filter requests relevant for them.
+
+
+General Settings
+Add new status type
+Define new workflow
+Add new custom field
+
+
+
+
+
+Mock-up of General Setting
