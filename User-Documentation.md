@@ -1,3 +1,6 @@
+⚠️ Please note, this page is still under construction, as the Agile Planning Platform Plugin is not fully developed yet.
+***
+
 This plugin implements a capacity planner which is part of an Agile Planning Platform.
 
 The capacity planner optimizes the coordination between agile teams to make sprints time-efficient.
