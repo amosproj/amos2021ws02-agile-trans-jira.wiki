@@ -1,3 +1,7 @@
+⚠️ Please note, this page is still under construction, as the Agile Planing Platform Plugin is not fully implemented yet.
+***
+
+
 ## Prerequisites
 * Development environment setup 
 
