@@ -6,9 +6,13 @@ Development environment setup
 Installing the JIRA Plugin with Atlassian SDK
 Open a command window and go to the directory where the pom.xml resides
 Enter the following command
+
 atlas-run
+
 Once the plugin has been started you will see similar information:
-image::https://github.com/amosproj/amos2021ws02-agile-trans-jira/blob/dev/Documentation/build-pic1.png[Installing the JIRA Plugin with Atlassian SDK]
+
+![Installing the JIRA Plugin with Atlassian SDK](https://github.com/woxihyc/Images/blob/doc/build-pic1.png?raw=true)
+
 Open http://localhost:2990/jira in your browser and login with following credentials:
 username: admin
 password: admin
