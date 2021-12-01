@@ -1,3 +1,6 @@
+⚠️ Please note, this page is still under construction, as the Agile Planning Platform Plugin is not fully developed yet.
+***
+
 From the early analysis of the customer requirements we decided to
 focus on the on premise variant. Jira on-premise is a Java application, which is bundled in a
 modified Version of Apache Tomcat and can feature an external database, which will be
