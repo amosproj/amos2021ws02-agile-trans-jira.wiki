@@ -25,19 +25,15 @@ workflow or permissions.
 
 In the scope of the Jirassic park project we would develop following modules:
 
-● Settings, implementing a general setting page
-
-● Issues, covering the accept and decline functionality within a request
-
-● Project management, which considers users with a project manager role and needed functionalities as: request management, project calendar and overview of open and closed requests
-
-● Team management offers almost the same features as the project management
+*  Settings, implementing a general setting page
+*  Custom fields, enabling option to choose a team, time span and epic link for the request
+*  Furthermore a module project setting will be implemented which control settings of a
+project and validates requirements
+*  Issues, covering the accept and decline functionality within a request
+*  Project management, which considers users with a project manager role and needed functionalities as: request management, project calendar and overview of open and closed requests
+*  Team management offers almost the same features as the project management
 module but from the perspective of a team manager role
 
-● Furthermore a module project setting will be implemented which control settings of a
-project and validates requirements
-
-● The create issue dialog should be enhanced by a custom field agile planning team
 
 ![Code Components](https://github.com/woxihyc/Images/blob/doc/design-pic2.png?raw=true)
 
