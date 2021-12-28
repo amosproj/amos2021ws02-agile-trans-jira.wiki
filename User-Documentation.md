@@ -9,17 +9,16 @@ The capacity planner optimizes the coordination between agile teams to make spri
 
 ## **A. Agile Planning**
 
-![](https://github.com/woxihyc/Images/blob/doc/user-pic2.png?raw=true)
+![Dropdown Menu](https://github.com/emiliakaf/Images/blob/19538440b24b99ca92203967b96d5d37c086a29a/User%20Docu/dropdown-menu.PNG)
 
 through the Agile Planning Menu, the user can access the Capacity Planner and access the Project Settings
 
-_**My Planer**_: leads the user to the planner main page of the Capacity Planner
-
-**_Project Settings_**: leads the user to project settings where they can enable the plugin for their project 
+_**My Planner**_: leads the user to the planner main page of the Capacity Planner
+![My Planner](https://github.com/emiliakaf/Images/blob/898eed0f0f198ea118a0178e6dfa588c2c10a472/User%20Docu/myPlanner.PNG)
 
 _**Team Management**_: overall management of teams and creation of new ones
 
-
+![Team Management](https://github.com/emiliakaf/Images/blob/f5b374741fdbbaf308ae41c84e4ef9b30be7014c/User%20Docu/teamManagement.PNG)
 
 ## **B. Side Navigation**
 
@@ -32,6 +31,7 @@ the side navigation gives an overview of the commands specific for the Capacity 
 _**Add Team Members**_: by clicking on it a Team Manager can add new members to teams they are responsible for
 
 _**Create Request**_: by clicking on it the create panel pops up and the user is able to create new request
+
 
 **_Request Overview_**: leads the user to a preset query, which filters all requests which are open or done
 
