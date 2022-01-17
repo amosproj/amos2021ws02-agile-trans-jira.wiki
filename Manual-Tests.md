@@ -1,5 +1,5 @@
 # 1. Open landing page
-**Prerequisites:**
+**Preconditions:**
 * User is logged-in in JIRA
 * Agile Planning Platform plug-in installed
 * APP enabled in current Project
@@ -17,6 +17,19 @@
 ![](https://github.com/emiliakaf/Images/blob/f5b374741fdbbaf308ae41c84e4ef9b30be7014c/User%20Docu/myPlanner.PNG)
 # 2. Personal Calender
 # 3. Request Overview Tab
+**Preconditions:**
+* User is logged-in in JIRA
+* Agile Planning Platform plug-in installed
+* APP enabled in current Project
+* My Planer landing page has been opened
+
+**Test Steps:**
+* Once in the landing page, click on the last tab called Request Overview
+* Check if the layout of the tab is as shown on the screenshot
+![](https://github.com/emiliakaf/Images/blob/d54ad76581a7d1a82240f56b016072b51daa6ce9/User%20Docu/requestOverviewTab.PNG)
+
+
+
 # 5. Export Requests
 # 6. Go to advanced Search
 # 7. List View
@@ -30,6 +43,18 @@
 # 15. Switch between JQL and Basic Search
 # 16. Sort Table
 # 17. Create Request
-# 18. Request Overview
+# 18. Request Overview Button
+**Preconditions:**
+* User is logged-in in JIRA
+* Agile Planning Platform plug-in installed
+* APP enabled in current Project
+* My Planer landing page has been opened
+
+**Test Steps:**
+1. Click on the Request Overview in the side navigation on left
+
+**Expected Outcome**
+* User has been redirected to a search view
+* Query filters all issues of type Request, which are assigned to the current user.
 
 
