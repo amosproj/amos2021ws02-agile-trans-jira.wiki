@@ -56,5 +56,18 @@
 **Expected Outcome**
 * User has been redirected to a search view
 * Query filters all issues of type Request, which are assigned to the current user.
+#19. Custom Fields
+**Preconditions:**
+* User is logged-in in JIRA
+* Agile Planning Platform plug-in installed
+* APP enabled in current Project
+* Jira Custom Field Overview has been opened (http://localhost:2990/jira/secure/admin/ViewCustomFields.jspa)
 
+**Test Steps:**
+None
+
+**Expected Outcome**
+
+* The following fields are present: Associated Team, Start of Work, End of Work
+* The correct types are set (Start of Work, End of Work: datepicker ; Associated Team: Single Choice)
 
