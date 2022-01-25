@@ -37,13 +37,73 @@
 # 9. More
 # 10. Project
 # 11. Type
+**Preconditions:**
+* User is logged-in in JIRA
+* Agile Planning Platform plug-in installed
+* APP enabled in current Project
+* My Planer landing page has been opened
+
+**Test Steps:**
+* Once in the landing page, click on the last tab called Request Overview
+* Next click on the dropdown menu called "Type". It should look like this: PLACEHOLDER IMAGE
+![](https://github.com/emiliakaf/Images/blob/d54ad76581a7d1a82240f56b016072b51daa6ce9/User%20Docu/requestOverviewTab.PNG)
+* Click an item in the dropdown menu. It will be displayed as checked 
+* The dropdown button now displays the checked item like this:  "Type: item"
+* Clicking multiple dropdown items will display them after "Type:" aswell
+
+
 # 12. Assignee
-# 13. More 
-# 14. Search
-# 15. Switch between JQL and Basic Search
-# 16. Sort Table
-# 17. Create Request
-# 18. Request Overview Button
+
+**Preconditions:**
+* User is logged-in in JIRA
+* Agile Planning Platform plug-in installed
+* APP enabled in current Project
+* My Planer landing page has been opened
+
+**Test Steps:**
+* Once in the landing page, click on the last tab called Request Overview
+* Next click on the dropdown menu called "Assignee". It should look like this: PLACEHOLDER IMAGE
+![](https://github.com/emiliakaf/Images/blob/d54ad76581a7d1a82240f56b016072b51daa6ce9/User%20Docu/requestOverviewTab.PNG)
+* Click an item in the dropdown menu. It will be displayed as checked 
+* The dropdown button now displays the checked item like this:  "Assignee: item"
+* Clicking multiple dropdown items will display them after "Assignee:" aswell
+
+# 13. Status
+
+**Preconditions:**
+* User is logged-in in JIRA
+* Agile Planning Platform plug-in installed
+* APP enabled in current Project
+* My Planer landing page has been opened
+
+**Test Steps:**
+* Once in the landing page, click on the last tab called Request Overview
+* Next click on the dropdown menu called "Status". It should look like this: PLACEHOLDER IMAGE
+![](https://github.com/emiliakaf/Images/blob/d54ad76581a7d1a82240f56b016072b51daa6ce9/User%20Docu/requestOverviewTab.PNG)
+* Click an item in the dropdown menu. It will be displayed as checked 
+* The dropdown button now displays the checked item like this:  "Status: item"
+* Clicking multiple dropdown items will display them after "Status:" aswell
+
+# 14. More 
+# 15. Search
+
+**Preconditions:**
+* User is logged-in in JIRA
+* Agile Planning Platform plug-in installed
+* APP enabled in current Project
+* My Planer landing page has been opened
+* List View is working correctly
+
+**Test Steps:**
+* Once in the landing page, click on the last tab called Request Overview
+* Next click on the blue search button. If issues exist, they are displayed in the overview below.
+* Click an item in one of the dropdown menus. You can chose one that fits the existing issues for testing.
+* Click search and the issues are filtered depending on the chosen dropdown option.
+
+# 16. Switch between JQL and Basic Search
+# 17. Sort Table
+# 18. Create Request
+# 19. Request Overview Button
 **Preconditions:**
 * User is logged-in in JIRA
 * Agile Planning Platform plug-in installed
@@ -56,7 +116,7 @@
 **Expected Outcome**
 * User has been redirected to a search view
 * Query filters all issues of type Request, which are assigned to the current user.
-#19. Custom Fields
+#20. Custom Fields
 **Preconditions:**
 * User is logged-in in JIRA
 * Agile Planning Platform plug-in installed
