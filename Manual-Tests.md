@@ -102,6 +102,22 @@
 
 # 16. Switch between JQL and Basic Search
 # 17. Sort Table
+
+**Preconditions:**
+* User is logged-in in JIRA
+* Agile Planning Platform plug-in installed
+* APP enabled in current Project
+* My Planer landing page has been opened
+
+
+
+**Test Steps:**
+* Once in the landing page, click on the last tab called Request Overview
+* Next click on the filter buttons, select from the drop-down menus, and press "Search" to get a list
+* Click on any attribute tabs of the lists, the sortable attributes will re-organize the list in the order of the chosen attribute.
+![](https://github.com/amosproj/amos2021ws02-agile-trans-jira/blob/dev/Documentation/sortable%20table.png?raw=true)
+
+
 # 18. Create Request
 # 19. Request Overview Button
 **Preconditions:**
