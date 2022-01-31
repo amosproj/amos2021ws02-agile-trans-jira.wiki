@@ -45,5 +45,11 @@ The backend folder contains the backend information of this project. It is a sta
 		  |	
 		  |-- pom.xml 					// Contains the Maven deployment information
 
-### Ussage
+### Usage
+You can start the demo instance by just typing
+
+```atlas-run``` 
+In the backend folder.
+
+Please check the requirements in the readme file.
 
