@@ -15,7 +15,9 @@
 1. My Planer item can be selected and opened
 2. Layout of My Planer is as shown in screenshot
 ![](https://github.com/emiliakaf/Images/blob/f5b374741fdbbaf308ae41c84e4ef9b30be7014c/User%20Docu/myPlanner.PNG)
-# 2. Personal Calender
+
+# 2. Personal Calendar
+
 # 3. Request Overview Tab
 **Preconditions:**
 * User is logged-in in JIRA
@@ -29,13 +31,28 @@
 ![](https://github.com/emiliakaf/Images/blob/d54ad76581a7d1a82240f56b016072b51daa6ce9/User%20Docu/requestOverviewTab.PNG)
 
 
-
 # 5. Export Requests
 # 6. Go to advanced Search
 # 7. List View
 # 8. Detail View
 # 9. More
+
 # 10. Project
+**Preconditions:**
+* User is logged-in in JIRA
+* Agile Planning Platform plug-in installed
+* APP enabled in current Project
+* My Planer landing page has been opened
+
+**Test Steps:**
+* Once on the landing page, click on the last tab called Request Overview
+* Next click on the dropdown menu with the name of the last project opened by the user
+* Start typing in another name project
+
+**Expected Outcome:**
+* All existing projects should appear in the dropdown
+* Desired items should appear while typing into the field
+
 # 11. Type
 **Preconditions:**
 * User is logged-in in JIRA
@@ -84,7 +101,25 @@
 * The dropdown button now displays the checked item like this:  "Status: item"
 * Clicking multiple dropdown items will display them after "Status:" aswell
 
-# 14. More 
+# 14. More+ 
+
+**Preconditions:**
+* User is logged-in in JIRA
+* Agile Planning Platform plug-in installed
+* APP enabled in current Project
+* My Planer landing page has been opened
+
+**Test Steps:**
+* Once on the landing page, click on the last tab called Request Overview
+* Next click on the dropdown menu called "More+"
+* Click one or more items in the dropdown menu. 
+
+**Expected Outcome:**
+
+* The item in the dropdown menu is displayed as checked
+* A new column with the name of the chosen item and respective information for each request in the list is added to the request table
+* Clicking multiple dropdown items will display multiple additional columns with respective information presented
+
 # 15. Search
 
 **Preconditions:**
@@ -101,6 +136,7 @@
 * Click search and the issues are filtered depending on the chosen dropdown option.
 
 # 16. Switch between JQL and Basic Search
+
 # 17. Sort Table
 
 **Preconditions:**
@@ -109,16 +145,29 @@
 * APP enabled in current Project
 * My Planer landing page has been opened
 
-
-
 **Test Steps:**
-* Once in the landing page, click on the last tab called Request Overview
-* Next click on the filter buttons, select from the drop-down menus, and press "Search" to get a list
-* Click on any attribute tabs of the lists, the sortable attributes will re-organize the list in the order of the chosen attribute.
+* Once on the landing page, click on the last tab called Request Overview
+* Next click on header Type/Issue key/Assignee/Reporter/Priority/status and press "Search" to get a list
+
+**Expected Outcome:**
+* The sortable columns will re-organize the list in the order of the chosen header. E.g., sorted by Type:
 ![](https://github.com/amosproj/amos2021ws02-agile-trans-jira/blob/dev/Documentation/sortable%20table.png?raw=true)
 
 
 # 18. Create Request
+**Preconditions:**
+* User is logged-in in JIRA
+* Agile Planning Platform plug-in installed
+* APP enabled in current Project
+* My Planer landing page has been opened
+
+**Test Steps:**
+1. Click on Create Request in the side navigation on left
+
+**Expected Outcome:**
+* If the Request type is not enabled for the current project, a notification is shown.
+* If the Request type is enabled for the current project, the user is redirected to the Create issue page where the current project and the request issue type are pre-set.
+
 # 19. Request Overview Button
 **Preconditions:**
 * User is logged-in in JIRA
@@ -132,6 +181,7 @@
 **Expected Outcome**
 * User has been redirected to a search view
 * Query filters all issues of type Request, which are assigned to the current user.
+
 #20. Custom Fields
 **Preconditions:**
 * User is logged-in in JIRA
