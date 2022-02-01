@@ -182,7 +182,7 @@
 * User has been redirected to a search view
 * Query filters all issues of type Request, which are assigned to the current user.
 
-#20. Custom Fields
+# 20. Custom Fields
 **Preconditions:**
 * User is logged-in in JIRA
 * Agile Planning Platform plug-in installed
@@ -195,5 +195,23 @@ None
 **Expected Outcome**
 
 * The following fields are present: Associated Team, Start of Work, End of Work
-* The correct types are set (Start of Work, End of Work: datepicker ; Associated Team: Single Choice)
+* The correct types are set (Start of Work, End of Work: datepicker; Associated Team: Single Choice)
+
+# 20. Custom Fields Search
+**Preconditions:**
+* User is logged-in in JIRA
+* Agile Planning Platform plug-in installed
+* APP enabled in current Project
+* Custom fields are enabled for searching in the settings (read more in README)
+* Jira Search Issues view is opened (Search > View all issues)
+
+**Test Steps:**
+1. Click +More to add an additional criterion.
+2. Choose one or more of the APP custom fields with pre-enabled search (Start of Work/End of Work/Associated Team)
+
+**Expected Outcome**
+
+* The custom fields are present as a criterion
+* After selection, the user is able to set a specific value to the field and the issues are sorted in accordance to that value
+
 
