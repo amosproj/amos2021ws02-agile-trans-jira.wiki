@@ -197,7 +197,7 @@ None
 * The following fields are present: Associated Team, Start of Work, End of Work
 * The correct types are set (Start of Work, End of Work: datepicker; Associated Team: Single Choice)
 
-# 20. Custom Fields Search
+# 21. Custom Fields Search
 **Preconditions:**
 * User is logged-in in JIRA
 * Agile Planning Platform plug-in installed
