@@ -212,6 +212,19 @@ None
 **Expected Outcome**
 
 * The custom fields are present as a criterion
-* After selection, the user is able to set a specific value to the field and the issues are sorted in accordance to that value
+* After selection, the user is able to set a specific value to the field and the issues are sorted in accordance with that value
+
+# 22. General Settings
+**Preconditions:**
+* User is logged-in in JIRA
+* Agile Planning Platform plug-in installed
+
+**Test Steps:**
+1. Go to JIRA Administration/Manage apps
+
+**Expected Outcome**
+
+* Agile Planning Platform/_General Settings_ is available and clickable 
+![](https://github.com/amosproj/amos2021ws02-agile-trans-jira/blob/dev/Documentation/general_settings.png)
 
 
