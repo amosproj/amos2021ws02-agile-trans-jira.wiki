@@ -5,18 +5,33 @@
 * APP enabled in current Project
 
 **Test Steps:**
-1. From top toolbar choose Agile Planning item
-2. Select My Planer from the dropdown menu
-3. Proove layout of My Planer Page as shown in the screenshot and check that following components are existing:
+*  From top toolbar choose Agile Planning item
+*  Select My Planer from the dropdown menu
+*  Proove layout of My Planer Page as shown in the screenshot and check that following components are existing:
    * Navigation side bar
    * Tabs bar
    
 **Expected Outcome:**
-1. My Planer item can be selected and opened
-2. Layout of My Planer is as shown in screenshot
-![](https://github.com/emiliakaf/Images/blob/f5b374741fdbbaf308ae41c84e4ef9b30be7014c/User%20Docu/myPlanner.PNG)
+* My Planer item can be selected and opened
+* Layout of My Planer is as shown in screenshot
+![](https://github.com/emiliakaf/Images/blob/d6e948ec3383de70f4e44d62d0c3077e3fe7d088/User%20Docu/landing_page..PNG)
 
 # 2. Personal Calendar
+**Preconditions:**
+* User is logged-in in JIRA
+* Agile Planning Platform plug-in installed
+* APP enabled in current Project
+* My Planer landing page has been opened
+
+**Test Steps:**
+* Check if layout of calendar is shown properly
+* Click on one of the issues, you should be redirected to the detailed view of the request 
+
+**Expected Outcome:**
+* Calendar Layout shown as expected
+* User has been redirected to issue detailed view after clicking on in in the calendar
+
+
 
 # 3. Request Overview Tab
 **Preconditions:**
