@@ -151,6 +151,25 @@
 * Click search and the issues are filtered depending on the chosen dropdown option.
 
 # 16. Switch between JQL and Basic Search
+**Preconditions:**
+* User is logged-in in JIRA
+* Agile Planning Platform plug-in installed
+* APP enabled in current Project
+* My Planer landing page has been opened
+* Request Overview has been opened
+* List View is working correctly
+
+
+**Test Steps:**
+* Once in the Request Overview tab, make a query using the buttons (e.g for Status select Open and In Progress, Assignee select unassigned)
+* Click the toggle button Use JQL
+* switch back to Basic Search
+
+
+**Expected Outcome:**
+* Once you have clicked the button, the query you have built through the buttons will be translated into JQL in the search field (JQL Query of the example above status IN ('Open','In Progress') AND  assignee is Empty )
+* you can switch back to basic searchand still your query is saved
+![](https://github.com/emiliakaf/Images/blob/9188293d4c1fbdc8bf6e57fa27ee57eb816595b8/User%20Docu/ToggleJQL.PNG)
 
 # 17. Sort Table
 
