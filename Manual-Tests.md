@@ -47,10 +47,27 @@
 
 
 # 5. Export Requests
+to be implemented in long term
 # 6. Go to advanced Search
+**Preconditions:**
+* User is logged-in in JIRA
+* Agile Planning Platform plug-in installed
+* APP enabled in current Project
+* My Planer landing page has been opened
+
+**Test Steps:**
+* Once on the landing page, click on the last tab called Request Overview
+* Click on the button Go To Advanced Search
+
+**Expected Result:**
+* After clicking the button you will be redirected to the native JIRA search
+
 # 7. List View
+to be implemented in long term
 # 8. Detail View
+to be implemented in long term
 # 9. More
+to be implemented in long term
 
 # 10. Project
 **Preconditions:**
