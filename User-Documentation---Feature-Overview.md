@@ -25,13 +25,14 @@ the planner main page gives an overview of both personal and team calendar, so t
 ### Planner Modes
 _**Personal Calendar**_: a calendar view of personal issues
 
-_**Team Calendar**_: a calendar view of the requests in progress
+_**Team Calendar**_: a calendar view of the requests in progress  - To be implemented
 
 `Mock-up of Calendar`
 
 ![](https://github.com/woxihyc/Images/blob/doc/user-pic4.png?raw=true)
 
 _**Request Overview**_: users can use either a basic or JQL search in order to filter requests relevant for them.
+
 ![](https://github.com/woxihyc/Images/blob/doc/user-pic5.png?raw=true)
 
 ### Side Navigation
@@ -40,9 +41,9 @@ The side navigation gives an overview of the commands specific for the Capacity 
 
 ![](https://github.com/woxihyc/Images/blob/doc/user-pic3.png?raw=true)
 
-**_Manage Teams_**: Quick link to the Team Management
+**_Manage Teams_**: Quick link to the Team Management - To be implemented
 
-_**Add Team Members**_: by clicking on it a Team Manager can add new members to teams they are responsible for
+_**Add Team Members**_: by clicking on it a Team Manager can add new members to teams they are responsible for  - To be implemented
 
 _**Create Request**_: by clicking on it the create panel pops up and the user is able to create new request
 
@@ -50,7 +51,7 @@ _**Create Request**_: by clicking on it the create panel pops up and the user is
 **_Request Overview_**: leads the user to a preset query, which filters all requests which are open or done
 
 
-## Team Management
+## Team Management - To be Implemented
 The Team Management gives the system administrator the ability to manage the teams available within the application. It is possible to map a team to a group from the Jira user management. Furthermore, Each Team has a team leader, which is then able to administer the users within this team.
 
 ![](https://github.com/amosproj/amos2021ws02-agile-trans-jira/blob/dev/Deliverables/team_mgmnt.png)
@@ -64,7 +65,7 @@ In which status a request on this Jira instance should be accepted or declined? 
 
 ### Plugin relevant issue fields
 Set the start date / end date field of the plugin as well as the field for displaying the different team options.
-## Request issue type
+### Request issue type
 Which issue type should be considered as the request issue type?
 
 ### Correct schemes
