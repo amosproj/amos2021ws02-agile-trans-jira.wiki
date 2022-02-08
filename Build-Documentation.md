@@ -1,12 +1,19 @@
-⚠️ Please note, this page is still under construction, as the Agile Planing Platform Plugin is not fully implemented yet.
-***
-
-
 ## Prerequisites
 * Development environment setup 
 
 ## Installing the JIRA Plugin with Atlassian SDK
-* Open a command window and go to the directory where the pom.xml resides
+You need to start the stack for frontend and backend seperately. Below is a description on how to do this.
+
+### Frontend Deployment
+* Open a command window and go to the directory /frontend.
+* Enter the following command
+
+`atlas-mvn package`
+
+This will build the frontend and listens for changes in the frontend. If changes occur the frotend will automatically redeploy.
+
+### Backend Deployment
+* Open a command window and go to the directory /backend.
 * Enter the following command
 
 `atlas-run`
