@@ -47,8 +47,8 @@
 
 
 # 4. Export Requests
-to be implemented in long term
-# 5. Go to advanced Search
+To be implemented in long term
+# 5. Go to Advanced Search
 **Preconditions:**
 * User is logged-in in JIRA
 * Agile Planning Platform plug-in installed
@@ -63,11 +63,11 @@ to be implemented in long term
 * After clicking the button you will be redirected to the native JIRA search
 
 # 6. List View
-to be implemented in long term
+To be implemented in long term
 # 7. Detail View
-to be implemented in long term
+To be implemented in long term
 # 8. More
-to be implemented in long term
+To be implemented in long term
 
 # 9. Project
 **Preconditions:**
