@@ -29,7 +29,7 @@
 
 **Expected Outcome:**
 * Calendar Layout shown as expected
-* User has been redirected to issue detailed view after clicking on in in the calendar
+* User has been redirected to issue detailed view after clicking on the issue in the calendar
 
 
 
