@@ -127,11 +127,11 @@ To be implemented in long term
 
 **Test Steps:**
 * Once in the landing page, click on the last tab called Request Overview
-* Next click on the dropdown menu called "Status". It should look like this: PLACEHOLDER IMAGE
+* Next click on the dropdown menu called "Status". It should look like this:
 ![](https://github.com/emiliakaf/Images/blob/d54ad76581a7d1a82240f56b016072b51daa6ce9/User%20Docu/requestOverviewTab.PNG)
 * Click an item in the dropdown menu. It will be displayed as checked 
 * The dropdown button now displays the checked item like this:  "Status: item"
-* Clicking multiple dropdown items will display them after "Status:" aswell
+* Clicking multiple dropdown items will display them after "Status:" as well
 
 # 13. More+ 
 
@@ -159,12 +159,12 @@ To be implemented in long term
 * Agile Planning Platform plug-in installed
 * APP enabled in current Project
 * My Planer landing page has been opened
-* List View is working correctly
+* The List View is working correctly
 
 **Test Steps:**
-* Once in the landing page, click on the last tab called Request Overview
+* Once on the landing page, click on the last tab called Request Overview
 * Next click on the blue search button. If issues exist, they are displayed in the overview below.
-* Click an item in one of the dropdown menus. You can chose one that fits the existing issues for testing.
+* Click an item in one of the dropdown menus. You can choose one that fits the existing issues for testing.
 * Click search and the issues are filtered depending on the chosen dropdown option.
 
 # 15. Switch between JQL and Basic Search
@@ -174,7 +174,7 @@ To be implemented in long term
 * APP enabled in current Project
 * My Planer landing page has been opened
 * Request Overview has been opened
-* List View is working correctly
+* The List View is working correctly
 
 
 **Test Steps:**
@@ -185,7 +185,7 @@ To be implemented in long term
 
 **Expected Outcome:**
 * Once you have clicked the button, the query you have built through the buttons will be translated into JQL in the search field (JQL Query of the example above status IN ('Open','In Progress') AND  assignee is Empty )
-* you can switch back to basic searchand still your query is saved
+* you can switch back to basic search and your query is still saved
 ![](https://github.com/emiliakaf/Images/blob/9188293d4c1fbdc8bf6e57fa27ee57eb816595b8/User%20Docu/ToggleJQL.PNG)
 
 # 16. Sort Table
@@ -231,7 +231,7 @@ To be implemented in long term
 
 **Expected Outcome**
 * User has been redirected to a search view
-* Query filters all issues of type Request, which are assigned to the current user.
+* Query filters all issues of type Request, which are assigned to the current user
 
 # 19. Custom Fields
 **Preconditions:**
