@@ -94,11 +94,11 @@ To be implemented in long term
 
 **Test Steps:**
 * Once in the landing page, click on the last tab called Request Overview
-* Next click on the dropdown menu called "Type". It should look like this: PLACEHOLDER IMAGE
+* Next click on the dropdown menu called "Type". It should look like this: 
 ![](https://github.com/emiliakaf/Images/blob/d54ad76581a7d1a82240f56b016072b51daa6ce9/User%20Docu/requestOverviewTab.PNG)
 * Click an item in the dropdown menu. It will be displayed as checked 
 * The dropdown button now displays the checked item like this:  "Type: item"
-* Clicking multiple dropdown items will display them after "Type:" aswell
+* Clicking multiple dropdown items will display them after "Type:" as well
 
 
 # 11. Assignee
@@ -110,12 +110,12 @@ To be implemented in long term
 * My Planer landing page has been opened
 
 **Test Steps:**
-* Once in the landing page, click on the last tab called Request Overview
-* Next click on the dropdown menu called "Assignee". It should look like this: PLACEHOLDER IMAGE
+* Once on the landing page, click on the last tab called Request Overview
+* Next click on the dropdown menu called "Assignee". It should look like this: 
 ![](https://github.com/emiliakaf/Images/blob/d54ad76581a7d1a82240f56b016072b51daa6ce9/User%20Docu/requestOverviewTab.PNG)
 * Click an item in the dropdown menu. It will be displayed as checked 
 * The dropdown button now displays the checked item like this:  "Assignee: item"
-* Clicking multiple dropdown items will display them after "Assignee:" aswell
+* Clicking multiple dropdown items will display them after "Assignee:" as well
 
 # 12. Status
 
