@@ -7,7 +7,7 @@
 **Test Steps:**
 *  From top toolbar choose Agile Planning item
 *  Select My Planer from the dropdown menu
-*  Proove layout of My Planer Page as shown in the screenshot and check that following components are existing:
+*  Prove layout of My Planer Page as shown in the screenshot and check that following components are existing:
    * Navigation side bar
    * Tabs bar
    
