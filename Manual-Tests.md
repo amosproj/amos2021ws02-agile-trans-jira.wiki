@@ -46,9 +46,9 @@
 ![](https://github.com/emiliakaf/Images/blob/d54ad76581a7d1a82240f56b016072b51daa6ce9/User%20Docu/requestOverviewTab.PNG)
 
 
-# 5. Export Requests
+# 4. Export Requests
 to be implemented in long term
-# 6. Go to advanced Search
+# 5. Go to advanced Search
 **Preconditions:**
 * User is logged-in in JIRA
 * Agile Planning Platform plug-in installed
@@ -62,14 +62,14 @@ to be implemented in long term
 **Expected Result:**
 * After clicking the button you will be redirected to the native JIRA search
 
-# 7. List View
+# 6. List View
 to be implemented in long term
-# 8. Detail View
+# 7. Detail View
 to be implemented in long term
-# 9. More
+# 8. More
 to be implemented in long term
 
-# 10. Project
+# 9. Project
 **Preconditions:**
 * User is logged-in in JIRA
 * Agile Planning Platform plug-in installed
@@ -85,7 +85,7 @@ to be implemented in long term
 * All existing projects should appear in the dropdown
 * Desired items should appear while typing into the field
 
-# 11. Type
+# 10. Type
 **Preconditions:**
 * User is logged-in in JIRA
 * Agile Planning Platform plug-in installed
@@ -101,7 +101,7 @@ to be implemented in long term
 * Clicking multiple dropdown items will display them after "Type:" aswell
 
 
-# 12. Assignee
+# 11. Assignee
 
 **Preconditions:**
 * User is logged-in in JIRA
@@ -117,7 +117,7 @@ to be implemented in long term
 * The dropdown button now displays the checked item like this:  "Assignee: item"
 * Clicking multiple dropdown items will display them after "Assignee:" aswell
 
-# 13. Status
+# 12. Status
 
 **Preconditions:**
 * User is logged-in in JIRA
@@ -133,7 +133,7 @@ to be implemented in long term
 * The dropdown button now displays the checked item like this:  "Status: item"
 * Clicking multiple dropdown items will display them after "Status:" aswell
 
-# 14. More+ 
+# 13. More+ 
 
 **Preconditions:**
 * User is logged-in in JIRA
@@ -152,7 +152,7 @@ to be implemented in long term
 * A new column with the name of the chosen item and respective information for each request in the list is added to the request table
 * Clicking multiple dropdown items will display multiple additional columns with respective information presented
 
-# 15. Search
+# 14. Search
 
 **Preconditions:**
 * User is logged-in in JIRA
@@ -167,7 +167,7 @@ to be implemented in long term
 * Click an item in one of the dropdown menus. You can chose one that fits the existing issues for testing.
 * Click search and the issues are filtered depending on the chosen dropdown option.
 
-# 16. Switch between JQL and Basic Search
+# 15. Switch between JQL and Basic Search
 **Preconditions:**
 * User is logged-in in JIRA
 * Agile Planning Platform plug-in installed
@@ -188,7 +188,7 @@ to be implemented in long term
 * you can switch back to basic searchand still your query is saved
 ![](https://github.com/emiliakaf/Images/blob/9188293d4c1fbdc8bf6e57fa27ee57eb816595b8/User%20Docu/ToggleJQL.PNG)
 
-# 17. Sort Table
+# 16. Sort Table
 
 **Preconditions:**
 * User is logged-in in JIRA
@@ -205,7 +205,7 @@ to be implemented in long term
 ![](https://github.com/amosproj/amos2021ws02-agile-trans-jira/blob/dev/Documentation/sortable%20table.png?raw=true)
 
 
-# 18. Create Request
+# 17. Create Request
 **Preconditions:**
 * User is logged-in in JIRA
 * Agile Planning Platform plug-in installed
@@ -219,7 +219,7 @@ to be implemented in long term
 * If the Request type is not enabled for the current project, a notification is shown.
 * If the Request type is enabled for the current project, the user is redirected to the Create issue page where the current project and the request issue type are pre-set.
 
-# 19. Request Overview Button
+# 18. Request Overview Button
 **Preconditions:**
 * User is logged-in in JIRA
 * Agile Planning Platform plug-in installed
@@ -233,7 +233,7 @@ to be implemented in long term
 * User has been redirected to a search view
 * Query filters all issues of type Request, which are assigned to the current user.
 
-# 20. Custom Fields
+# 19. Custom Fields
 **Preconditions:**
 * User is logged-in in JIRA
 * Agile Planning Platform plug-in installed
@@ -248,7 +248,7 @@ None
 * The following fields are present: Associated Team, Start of Work, End of Work
 * The correct types are set (Start of Work, End of Work: datepicker; Associated Team: Single Choice)
 
-# 21. Custom Fields Search
+# 20. Custom Fields Search
 **Preconditions:**
 * User is logged-in in JIRA
 * Agile Planning Platform plug-in installed
@@ -265,7 +265,7 @@ None
 * The custom fields are present as a criterion
 * After selection, the user is able to set a specific value to the field and the issues are sorted in accordance with that value
 
-# 22. General Settings
+# 21. General Settings
 **Preconditions:**
 * User is logged-in in JIRA
 * Agile Planning Platform plug-in installed
